@@ -1,0 +1,81 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+     font-family: "Poppins", sans-serif;
+}
+.gamecontainer{
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+    align-items: center;
+    flex-direction: column;
+    gap: 100px;
+
+    .tittle-sections{
+        padding: 0px 34px;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+
+        h1{
+            font-size: 2.5rem;
+        }
+
+    .game-turns-details-containers{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        span{
+            font-size: 22px;
+        }
+        button{
+            margin: 23px;
+            padding: 1px 18px;
+            font-size: 15px;
+            font-weight: bolder;
+            height: 35.5;
+            cursor: pointer;
+            border-radius: 1px;
+        }
+    }
+    }
+
+    .actual-game-container{
+        display: flex;
+        flex-direction: column;
+
+        .game-row{
+            display: flex;
+            align-items: center;
+
+            .box{
+                border:3px solid black;
+                font-size: 8vw;
+                cursor: pointer;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                width: 8vw;
+                height: 8vw;
+            }
+            .border-left{
+                border-left: 0;
+            }
+            .border-right{
+                border-right: 0;
+            }
+            .border-top{
+                border-top: 0;
+            }
+            .border-bottom{
+                border-bottom: 0;
+            }
+            .box:hover{
+                background-color: lightslategrey;
+            }
+        }
+    }
+}
