@@ -1,0 +1,19 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.container{
+    height: 200px;
+    width: 300px;
+    border: 1px solid black;
+    background-color: aqua;
+    transition: width 5s;/**transition is a CSS property that allows you to 
+                            animate changes smoothly instead of happening instantly.
+                            transition: property duration timing-function delay;
+                                                                                  **/
+}
+.container:hover{
+    width: 600px;
+    background-color: blue;
+}

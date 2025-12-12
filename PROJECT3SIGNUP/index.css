@@ -1,0 +1,108 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    overflow: hidden;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBY70Tbvm7asm06CGKtM8TZtBop4aD12jxkQ&s");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.background{
+    position: relative;
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.glass-card{
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 20px;
+    padding: 30px 40px;
+    width: 350px;
+    box-shadow: 0 15 25 rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(0, 0, 0, 0.3);
+    color: white;
+    text-align: center;
+}
+.glass-card h1{
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+.glass-card p{
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    color: rgba(255, 255, 255, 0.8);
+}
+.input-group{
+    margin-bottom: 20px;
+    text-align: left;
+}
+.input-group label{
+    font-size: 1rem;
+    margin-bottom: 5px;
+    color: rgba(255, 255, 255, 0.8);
+    display: block;
+}
+.input-group input{
+    width: 100%;
+    padding: 10px;
+    font-size: 1rem;
+    border-radius: 5px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    outline: none;
+    transition: all 0.3 ease;
+}
+.input-group input:placeholder{
+    color: rgba(255, 255, 255, 0.5);
+}
+.input-group input:focus{
+    border: 1px solid rgba(255, 255, 255, 0.5);
+}
+button{
+    width: 100%;
+    padding: 10px 20px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    color:white;
+    background: #b04d28;
+    background: linear-gradient(90deg, rgba(176, 77, 40, 1) 0%,
+                   rgba(87, 199, 133, 1) 50%, rgba(237, 221, 83, 1) 100%);
+    transition: all 0.3 ease;
+    cursor: pointer;
+}
+button:hover{
+background: linear-gradient(90deg, #FDBB2D 0%, #22C1C3 100%);
+}
+.login-link{
+    margin-top: 20px;
+    font-size: 1rem;
+    color: rgba(255, 255, 255, 0.8);
+    text-decoration: none;
+    display: inline-block;
+    transition: all 0.3 ease;
+}
+.login-link:hover{
+    color: rgba(255, 255, 255, 1);
+}
+.login-link a{
+    color: #FDBB2D;
+    font-weight: bold;
+    text-decoration: none;
+}
+.login-link a:hover{
+    color: #b04d28;
+    text-decoration: underline;
+}

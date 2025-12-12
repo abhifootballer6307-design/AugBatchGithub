@@ -1,0 +1,18 @@
+#container{
+    background-color: aqua;
+    height: 200px;
+    width: 200px;
+    border: 2px solid black;
+}
+#container:hover{
+    background-color: blue;
+    width: 400px;
+
+}
+#input:focus{
+    border: 3px solid red;
+}
+button:active{
+    background-color: red;
+    color: beige;
+}

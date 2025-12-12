@@ -1,0 +1,15 @@
+.progress{
+    background-color: aqua;
+    border: 1px solid black;
+    border-radius: 5px;
+    height: 20px;
+    overflow: hidden;
+}
+.progress-bar{
+    background-color: antiquewhite;
+    color: #fff;
+    height: 100%;
+    overflow: hidden;
+    text-align: center;
+    width: 30%;
+}

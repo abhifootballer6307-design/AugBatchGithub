@@ -1,0 +1,291 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+     font-family: "Poppins", sans-serif;
+     scroll-behavior: smooth;
+}
+body{
+    max-width: 1400px;
+    background: #b04d28;
+    background: linear-gradient(90deg, rgba(176, 77, 40, 1) 0%, rgba(66, 237, 138, 1) 72%, rgba(237, 221, 83, 1) 100%);
+    margin: 0 auto;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 50px;
+    height: 80px;
+}
+.navbarheader{
+    color: #1a1c20;
+    font-size: 22px;
+    font-weight: 600;
+    text-decoration: none;
+}
+.icons-Container{
+    a{
+        margin: 0px 10px;
+        text-decoration: none;
+        color: #1a1c20;
+
+        span{
+            margin-left: 5px;
+        }
+    }
+    .emailbtn{
+        color: #fff;
+        background-color: #1a1c20;
+        padding: 5px 15px;
+        border-radius: 5px;
+    }
+}
+.intro-sections{
+    display: flex;
+    justify-content: space-between;
+    margin: 50px 0 100px 0;
+    align-items: center;
+    padding: 0 50px;
+    gap: 40px;
+
+    .intro-sections-content{
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+
+        h2{
+            font-size: 45px;
+        }
+        
+        .links{
+            margin-top: 25px;
+
+            a{
+                display: inline-block;
+                padding: 5px 10px;
+                border: 2px solid #4a76ee;
+                border-radius: 5px;
+                margin-right: 10px;
+                margin-bottom: 10px;
+                transition: 0.1s;
+                text-decoration: none;
+                color: #4a76ee;
+            }
+        }
+    }
+    .portfolio-image{
+        img{
+            border-radius: 50%;
+        }
+    }
+}
+.skillssections{
+   display: flex;
+   flex-direction: column;
+   padding: 0px 50px;
+   margin-bottom: 100px;
+   justify-content: center;
+   align-items: center;
+   text-align: center;
+
+   h2{
+    justify-content: center;
+    text-align: center;
+    font-size: 35px;
+   }
+   p{
+    margin-bottom: 20px;
+   }
+   .dev-skills-container{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    flex-wrap: wrap;
+
+    .cells{
+        display: flex;
+        justify-content: center;
+        text-align: center;
+        gap: 20px;
+        padding: 10px 20px;
+        width: 200px;
+        margin: 10px;
+        border: 1.5px solid #d3d3d3;
+        border-radius: 5px;
+
+        img{
+            width: 30px;
+            height: 30px;
+            object-fit:contain;
+            border-radius: 2px;
+        }
+    }
+
+   }
+}
+.testimony{
+    display: flex;
+    flex-direction: column;
+    padding: 0px 50px;
+    margin-bottom: 100px;
+
+    h2{
+        margin-bottom: 30px;
+        font-size: 35px;
+    }
+    .testimonycontentcontainer{
+        display: flex;
+        gap:50px;
+        align-items: center;
+
+        .testimonyimagecontainer{
+            img{
+                width: 200px;
+                object-fit: cover;
+                border-radius: 50%;
+                aspect-ratio: 1/1;
+                margin-bottom: 10px;
+            }
+            .testimony-image-header{
+                font-weight: 600;
+            }
+            text-align: center;
+        }
+        .testimonytextcontainer{
+            flex: 1;
+        }
+    }
+}
+.contact-section{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 10px;
+    padding: 0px 50px;
+
+    h2{
+        font-size: 35px;
+        margin-bottom: 30px;
+    }
+    .contact-section-cont{
+        display: flex;
+        gap: 50px;
+
+        .contact-text-container{
+            flex: 1;
+        }
+        .contact-details-container{
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+
+            input{
+                border: 2px solid #4a76ee;
+                background-color: transparent;
+                padding: 10px;
+                margin-bottom: 15px;
+                outline: none;
+            }
+            textarea{
+                border: 2px solid #4a76ee;
+                background-color: transparent;
+                padding: 10px;
+                margin-bottom: 15px;
+                outline: none;
+                resize: none;
+            }
+            button{
+                font-size: 16px;
+                color: #fff;
+                background-color: #4a76ee;
+                border: none;
+                height: 50px;
+                cursor: pointer;
+                transition: 0.1;
+            }
+        }
+    }
+}
+@media(max-width:740px){
+    .intro-sections{
+        
+        flex-direction: column-reverse;
+
+        .intro-sections-content{
+            h2{
+                font-size: 30px;
+            }
+           
+        }
+         .portfolio-image{
+                img{
+                    width: 300px;
+                }
+            }
+}
+    .testimony{
+      
+        text-align: center;
+
+        .testimonycontentcontainer{
+            flex-direction: column;
+            
+        }
+    }
+    .contact-section{
+        
+        .contact-section-cont{
+            flex-direction: column;
+        }
+    }
+
+}
+
+
+@media(max-width:600px){
+    .navbar{
+        padding: 0px 20px;
+
+        .icons-Container{
+            span{
+                display: none;
+            }
+            .emailbtn{
+                background-color: transparent;
+                padding: 0px;
+                color: #1a1c20;
+            }
+            a{
+                font-size: 22px;
+            }
+        }
+    }
+    .intro-sections{
+        padding: 0px 20px;
+        flex-direction: column-reverse;
+
+        .intro-sections-content{
+            h2{
+                font-size: 30px;
+            }
+        }
+    }
+    .skillssections{
+        padding: 0px 20px;
+    }
+    .testimony{
+        padding: 0px 20px;
+        text-align: center;
+
+        .testimonycontentcontainer{
+            flex-direction: column;
+            
+        }
+    }
+    .contact-section{
+        padding: 0px 20px;
+        .contact-section-cont{
+            flex-direction: column;
+        }
+    }
+}

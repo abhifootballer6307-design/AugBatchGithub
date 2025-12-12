@@ -1,0 +1,8 @@
+p::before{
+    content: "start--";
+    color: blue;
+}
+p::after{
+    content: " tick";
+    color: aqua;
+}
